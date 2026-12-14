@@ -1,4 +1,4 @@
-//! Lawrence Magno
+//! Leomar Buladaco
 //! Student Information Management System
 //!
 //! Entry point of the program. It shows the menu and calls the right
